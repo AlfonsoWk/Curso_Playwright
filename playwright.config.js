@@ -28,12 +28,17 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
+    baseURL: "https://www.saucedemo.com",
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
+    trace: 'on-first-retry',
+
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     launchOptions: {
       slowMo: 1200, // pausa 1,2 segundos entre acciones del navegador
     },
-    trace: 'on-first-retry',
+
   },
 
   /* Configure projects for major browsers */
